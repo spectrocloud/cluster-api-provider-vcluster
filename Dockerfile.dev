@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.26.11-alpine as builder
+FROM golang:1.27.5-alpine as builder
 
 RUN apk add --no-cache gcc g++ bash curl tar
 
